@@ -1,5 +1,7 @@
 # Welcome to the RobotLib wiki!
 
+RobotLib is a combined Sooner Competitive Robotics effort to provide easy to use classes to make developing robots easier.
+
 # Installation
 ## Step 1. Download
 Download the latest version of RobotLib at  
