@@ -2,7 +2,8 @@
 
 # Installation
 ## Step 1. Download
-Download the latest version of RobotLib at https://github.com/Sooner-Competitive-Robotics/RobotLib/archive/master.zip
+Download the latest version of RobotLib at
+https://github.com/Sooner-Competitive-Robotics/RobotLib/archive/master.zip
 
 Extract the zip into C:/Users/<YOUR_WINDOWS_USER>/Documents/Arduino/libraries/RobotLib/
 ## Step 2. Done
