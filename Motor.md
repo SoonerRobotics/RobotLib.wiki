@@ -18,11 +18,23 @@ Initalizes a 2 pin motor
 Motor motor;
 motor.begin(3,5); //Initalizes the motor on PWM pins 3 and 5
 ```
+### Motor* begin(int in1pin, int in2pin, bool reverse);
+Initalizes a 2 pin motor
+```C++
+Motor motor;
+motor.begin(3,5,true); //Initalizes the motor on PWM pins 3 and 5. Spins in reverse.
+```
 ### Motor* begin(int in1pin, int in2pin, int enpin);
 Initalizes a 3 pin motor
 ```C++
 Motor motor;
 motor.begin(4,5,3); //Initalizes the motor on digital pins 4 and 5, and PWM pin 3.
+```
+### Motor* begin(int in1pin, int in2pin, int enpin, bool reverse);
+Initalizes a 3 pin motor
+```C++
+Motor motor;
+motor.begin(4,5,3, true); //Initalizes the motor on digital pins 4 and 5, and PWM pin 3. Rotates in reverse.
 ```
 ### Motor* setDefaultOnZero(int high);
 Set the default signal to send to in1pin and in2pin on 0 speed. By default, this is set to HIGH.
