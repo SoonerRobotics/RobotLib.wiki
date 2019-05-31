@@ -5,15 +5,15 @@ RobotLib is a combined Sooner Competitive Robotics effort to provide easy to use
 # Installation
 ## Step 1. Download
 
-Get the latest release from [our releases](https://github.com/Sooner-Competitive-Robotics/RobotLib/releases) and download the RobotLib.zip for the version you want. 
+Get the latest release from [our releases](https://github.com/Sooner-Competitive-Robotics/RobotLib/releases) and download the RobotLib.zip Asset for the version you want. You will most likely want the latest version.
 
 ## Step 2. Install
 
-in Arduino, go to Sketch > Include Library > Add .ZIP Library... and select RobotLib.zip. You're done!
+In Arduino, go to Sketch > Include Library > Add .ZIP Library... and select RobotLib.zip.
 
-## Step 2. Done
+## Step 3. Done
 
-That's it, you're done. Now you can include the library in your Arduino sketches with
+That's it, you're done! Now you can include the library in your Arduino sketches with
 ```C++
 #include <RobotLib.h>
 ```
