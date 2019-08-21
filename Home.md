@@ -6,6 +6,13 @@ RobotLib is a combined Sooner Competitive Robotics effort to provide easy to use
 You can find the documentation and examples for various classes in the sidebar on the right.
 
 # Installation
+
+## Using Arduino Package Manager
+
+Open the Arduino Library Manager and search for "RobotLib". Click Install. You're done!
+
+## Manual
+
 ### Step 1. Download
 
 Get the latest release from [our releases](https://github.com/Sooner-Competitive-Robotics/RobotLib/releases) and download the RobotLib.zip Asset for the version you want. You will most likely want the latest version.
